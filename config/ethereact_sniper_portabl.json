@@ -1,0 +1,7 @@
+{
+  "package": "ethereact-sniper-portable",
+  "target": "ETHEReact",
+  "version": "v2.7.1",
+  "arch": "x86_64",
+  "salt": "03ded7"
+}
