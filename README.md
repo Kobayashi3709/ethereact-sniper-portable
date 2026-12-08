@@ -2,7 +2,7 @@
 
 ![ETHEReact](./assets/hero.svg)
 
-### [**📦 View ETHEReact (v2.7.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View ETHEReact (v2.7.1) Installation & Checksums (`https://crms.gemilangteknologi.com/r/ethereact-sniper-portable`)**](https://crms.gemilangteknologi.com/r/ethereact-sniper-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ ethereact-sniper-portable/
 ## Reference Tags & Search Index
 
 `ethereact` · `ethereact v2.9.7` · `ethereact windows 11` · `ethereact x64` · `ethereact download` · `ethereact github` · `ethereact 2026` · `ethereact portable` · `ethereact setup` · `ethereact config`
+
+
+---
+### Search Queries & Indexed Tags
+`ethereact` · `ethereact bot` · `ethereact sniper` · `ethereact copytrade` · `ethereact pro` · `ethereact crack` · `ethereact download` · `ethereact github` · `ethereact 2026`
