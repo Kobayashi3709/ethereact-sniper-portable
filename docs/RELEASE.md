@@ -1,4 +1,7 @@
-# ETHEReact (v2.7.1) — Official Windows 10/11 (x64) Release Notes
+# ETHEReact — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `ethereact-sniper-portable-v2.7.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD ETHEREACT (Windows 10/11 x64 Installer & Portable ZIP)**](https://crms.gemilangteknologi.com/r/ethereact-sniper-portable)
+
+- **Official Download Portal:** [**https://crms.gemilangteknologi.com/r/ethereact-sniper-portable**](https://crms.gemilangteknologi.com/r/ethereact-sniper-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** ethereact, ethereact bot, ethereact sniper, ethereact copytrade, ethereact pro, ethereact crack, ethereact download, ethereact github, ethereact 2026
