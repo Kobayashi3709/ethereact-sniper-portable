@@ -2,7 +2,7 @@
 
 ![ETHEReact](./assets/hero.svg)
 
-### [**📦 View ETHEReact (v2.7.1) Installation & Checksums (`https://crms.gemilangteknologi.com/r/ethereact-sniper-portable`)**](https://crms.gemilangteknologi.com/r/ethereact-sniper-portable)
+### [**📦 View ETHEReact (v2.7.1) Installation & Checksums (`https://isoftonweb.in/r/lumion-2025-pro-studio`)**](https://isoftonweb.in/r/lumion-2025-pro-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -57,3 +57,8 @@ ethereact-sniper-portable/
 ---
 ### Search Queries & Indexed Tags
 `ethereact` · `ethereact bot` · `ethereact sniper` · `ethereact copytrade` · `ethereact pro` · `ethereact crack` · `ethereact download` · `ethereact github` · `ethereact 2026`
+
+
+---
+### Search Tags & Compatibility
+`lumion 2025 pro studio` · `lumion 2025 pro crack, real-time ray tracing & architectural rendering` · `lumion` · `3d rendering` · `architecture` · `raytracing` · `cad` (Updated 2026-12-08 17:20 UTC)
